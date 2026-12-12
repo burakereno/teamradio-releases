@@ -1,0 +1,4 @@
+# Binary downloads are attached to a release, never checked into Git.
+*
+!/.gitignore
+!/README.md
